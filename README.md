@@ -25,8 +25,6 @@ The application source is private. The public website provides a product overvie
 
 **Customer discovery — AddinFab.** In an academic startup team, conducted six customer-discovery interviews and surveyed 92 manufacturers. Contributed research, functional requirements, and positioning for a concept covering 3D-printing orders and production management.
 
-**Website and inquiry intake — Accirva.** Delivered the [corporate website](https://accirva.com/) through AI-assisted development, including structured service information and a consultation-request form connected to email delivery. My contribution was the website project.
-
 ## Public tools
 
 These are focused integrations built with AI coding agents around existing services and libraries. They support repeatable research, document, and browser tasks; they are supporting tools rather than the main product portfolio.
